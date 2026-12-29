@@ -1,0 +1,11 @@
+{
+  "score": 1.0,
+  "cases_passed": 200,
+  "cases_total": 200,
+  "percent": 100.0,
+  "run_time_sec": 4.368,
+  "failure_type": "none",
+  "seed": 20261229,
+  "failures": [],
+  "submission": "solution"
+}

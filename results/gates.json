@@ -1,0 +1,15 @@
+{
+  "seed": 20261229,
+  "cases": 200,
+  "solution_repeats": [
+    {"score": 1.0, "cases_passed": 200, "run_time_sec": 5.153},
+    {"score": 1.0, "cases_passed": 200, "run_time_sec": 4.444},
+    {"score": 1.0, "cases_passed": 200, "run_time_sec": 4.355}
+  ],
+  "starter": {"score": 0.0, "cases_passed": 0},
+  "broken": {
+    "ignore_duplicates": {"score": 0.0, "cases_passed": 192},
+    "bad_escapes": {"score": 0.0, "cases_passed": 174},
+    "hardcoded": {"score": 0.0, "cases_passed": 0}
+  }
+}
