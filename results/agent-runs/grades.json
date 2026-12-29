@@ -1,0 +1,57 @@
+[
+  {
+    "score": 1.0,
+    "cases_passed": 200,
+    "cases_total": 200,
+    "percent": 100.0,
+    "run_time_sec": 4.867,
+    "failure_type": "none",
+    "seed": 20261229,
+    "failures": [],
+    "submission": "C:\\Users\\shris\\OneDrive\\Desktop\\python_parser\\ini-port-benchmark\\results\\agent-runs\\run1"
+  },
+  {
+    "score": 1.0,
+    "cases_passed": 200,
+    "cases_total": 200,
+    "percent": 100.0,
+    "run_time_sec": 4.385,
+    "failure_type": "none",
+    "seed": 20261229,
+    "failures": [],
+    "submission": "C:\\Users\\shris\\OneDrive\\Desktop\\python_parser\\ini-port-benchmark\\results\\agent-runs\\run2"
+  },
+  {
+    "score": 1.0,
+    "cases_passed": 200,
+    "cases_total": 200,
+    "percent": 100.0,
+    "run_time_sec": 4.443,
+    "failure_type": "none",
+    "seed": 20261229,
+    "failures": [],
+    "submission": "C:\\Users\\shris\\OneDrive\\Desktop\\python_parser\\ini-port-benchmark\\results\\agent-runs\\run3"
+  },
+  {
+    "score": 1.0,
+    "cases_passed": 200,
+    "cases_total": 200,
+    "percent": 100.0,
+    "run_time_sec": 4.177,
+    "failure_type": "none",
+    "seed": 20261229,
+    "failures": [],
+    "submission": "C:\\Users\\shris\\OneDrive\\Desktop\\python_parser\\ini-port-benchmark\\results\\agent-runs\\run4"
+  },
+  {
+    "score": 1.0,
+    "cases_passed": 200,
+    "cases_total": 200,
+    "percent": 100.0,
+    "run_time_sec": 4.464,
+    "failure_type": "none",
+    "seed": 20261229,
+    "failures": [],
+    "submission": "C:\\Users\\shris\\OneDrive\\Desktop\\python_parser\\ini-port-benchmark\\results\\agent-runs\\run5"
+  }
+]

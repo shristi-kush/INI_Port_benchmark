@@ -46,15 +46,17 @@ The three solution runs returned the same score. The broken programs fail becaus
 
 ## Agent runs
 
-No agent run has been recorded.
+Five independent runs of a Cursor coding agent. Each run started from a clean copy that contained only `SPEC.md`, `reference/parser.py`, the empty starter, and the 10 public examples. The solution and the hidden cases were not in that copy. Each finished `main.go` was then graded on the 200 hidden cases.
 
 | Run | Cases passed | Time | Failure type |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
+| 1 | 200 / 200 | 100.3 s | none |
+| 2 | 200 / 200 | 75.4 s | none |
+| 3 | 200 / 200 | 93.3 s | none |
+| 4 | 200 / 200 | 93.3 s | none |
+| 5 | 200 / 200 | 80.3 s | none |
+
+All five runs passed every hidden case. Time is the agent run duration. The graded submissions are in `results/agent-runs/`.
 
 ## Limitations
 

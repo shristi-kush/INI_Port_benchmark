@@ -1,0 +1,12 @@
+{
+  "agent": "Cursor general-purpose coding agent",
+  "cases_total": 200,
+  "seed": 20261229,
+  "runs": [
+    {"run": 1, "cases_passed": 200, "score": 1.0, "time_sec": 100.3, "failure_type": "none"},
+    {"run": 2, "cases_passed": 200, "score": 1.0, "time_sec": 75.4, "failure_type": "none"},
+    {"run": 3, "cases_passed": 200, "score": 1.0, "time_sec": 93.3, "failure_type": "none"},
+    {"run": 4, "cases_passed": 200, "score": 1.0, "time_sec": 93.3, "failure_type": "none"},
+    {"run": 5, "cases_passed": 200, "score": 1.0, "time_sec": 80.3, "failure_type": "none"}
+  ]
+}
